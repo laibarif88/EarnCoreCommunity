@@ -1,0 +1,196 @@
+/* Center the container */
+.signup-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column; /* Ensure vertical stacking on small screens */
+    margin-top: -45px; 
+    margin-left: -90px;
+    padding: 1rem; /* Add padding for small screens */
+    width: 100%;
+    /* height: 100vh; */
+    box-sizing: border-box; /* Include padding in width/height calculations */
+}
+
+/* Styling for the signup form */
+.signup-form {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2); /* Dense shadow for form */
+    padding: 2rem;
+    text-align: center;
+    width: 100%;
+    max-width: 480px; /* Increased max width for better visibility */
+    margin: 0 auto; /* Center align on small screens */
+    box-sizing: border-box; /* Include padding in the width */
+}
+
+/* Logo styling */
+.signup-logo {
+    width: 100px; /* Adjust size for small screens */
+    margin: 0 auto 1rem auto; /* Center the logo and add space below */
+    display: block;
+}
+
+/* Form title */
+h2 {
+    color: #333333;
+    font-size: 1.9rem;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+}
+
+/* Input field styling */
+.input-field {
+    width: 100%;
+    padding: 12px; /* Increased padding for inputs */
+    margin: 10px 0;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+    font-size: 1rem;
+}
+
+/* Terms and conditions section */
+.terms {
+    display: flex;
+    align-items: center;
+    justify-content: center; /* Center align terms text */
+    margin: 1rem 0;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+.terms input[type="checkbox"] {
+    margin-right: 8px;
+}
+
+/* Link styling within terms */
+.terms a {
+    color: #f05b33;
+    text-decoration: none;
+}
+
+.terms a:hover {
+    text-decoration: underline;
+}
+
+/* Signup button */
+.signup-btn {
+    background-color: #f05b33;
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: bold;
+    padding: 12px; /* Slightly larger button padding */
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 1rem;
+    transition: background-color 0.3s;
+}
+
+.signup-btn:hover {
+    background-color: #e65b00;
+}
+
+/* Back link styling */
+.back-link {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    text-align: center; /* Center align */
+}
+
+.back-link a {
+    color: #333333;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.back-link a:hover {
+    text-decoration: underline;
+}
+
+/* Signin link styling */
+.signin-link {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    text-align: center; /* Center align */
+}
+
+.signin-link a {
+    color: #f05b33;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.signin-link a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive styles for medium screens */
+@media (max-width: 768px) {
+    .signup-form {
+        padding: 1.5rem; /* Reduce padding */
+        width: 100%;
+        max-width: 430px; /* Adjust the max width */
+    }
+
+    .signup-logo {
+        width: 90px; /* Smaller logo for medium screens */
+    }
+
+    h2 {
+        font-size: 1.6rem; /* Adjust title font size */
+    }
+
+    .input-field {
+        font-size: 1rem; /* Keep input text legible */
+    }
+
+    .terms {
+        font-size: 0.85rem; /* Adjust font size for terms */
+    }
+
+    .signup-btn {
+        font-size: 1rem; /* Maintain button size for touch devices */
+    }
+}
+
+/* Responsive styles for small screens */
+@media (max-width: 480px) {
+    .signup-container {
+        margin-left: -150px;
+        padding: 1rem; /* Adjust padding for better alignment */
+    }
+
+    .signup-form {
+        padding: 1rem; /* Slightly increased padding */
+        width: 200%;
+        max-width: 480px; /* Further increase the max width */
+    }
+
+    .signup-logo {
+        width: 100px; /* Keep logo consistent */
+    }
+
+    h2 {
+        font-size: 1.5rem; /* Adjust title font size */
+    }
+
+    .input-field {
+        font-size: 1rem; /* Adjust font size for inputs */
+    }
+
+    .terms {
+        font-size: 0.85rem; /* Adjust font size for terms text */
+    }
+
+    .signup-btn {
+        font-size: 1rem; /* Adjust button font size */
+    }
+
+    .back-link,
+    .signin-link {
+        font-size: 0.85rem; /* Adjust font size for links */
+    }
+}

@@ -1,0 +1,68 @@
+.resource-page {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  width: 100%;
+  padding: 20px;
+  color: #333333;
+  align-items: center; /* Center-align content */
+}
+
+.resource-page h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #f05b33;
+  position: sticky;
+  top: 0;
+  margin-top: -100px; /* Move title further up */
+  margin-bottom: 5px;
+  margin-left: -850px; /* Move title slightly to the right */
+  /* z-index: 10; */
+}
+
+.resource-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* Dynamic columns */
+  gap: 20px; /* Consistent gap between cards */
+  justify-items: center; /* Center-align cards */
+  width: 100%;
+  margin-top: 20px;
+}
+
+/* Medium screens */
+@media (max-width: 1024px) {
+  .resource-grid {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  }
+}
+
+/* Small screens */
+@media (max-width: 768px) {
+  .resource-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 columns on small screens */
+    margin-left: -100px;
+    gap: 20px; /* Adjust spacing between cards */
+  }
+
+  .resource-page h1 {
+    font-size: 1.8rem; /* Slightly reduce title size */
+    margin-left: -130px; /* Align to center */
+  }
+}
+
+/* Very small screens */
+@media (max-width: 480px) {
+  .resource-grid {
+    grid-template-columns: 1fr; /* Single column layout */
+    gap: 10px; /* Reduce gap for smaller screens */
+  }
+
+  .resource-page h1 {
+    font-size: 1.5rem; /* Smaller title size */
+    text-align: center; /* Center-align text */
+  }
+
+  .resource-page {
+    padding: 10px; /* Adjust padding for smaller devices */
+  }
+}

@@ -1,0 +1,233 @@
+/* Center the login page */
+.login-container {
+    display: flex; 
+    align-items: center;
+    justify-content: center;
+    margin-left: -10%;
+    width: 100%;
+    margin-top: 30px;
+    box-sizing: border-box;
+}
+
+/* Styling for the login form */
+.login-form {
+    width: 100%; /* Adjust width for smaller screens */
+    max-width: 500px; /* Set a consistent max-width */
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    padding: 2rem;
+    text-align: center;
+    color: #333333;
+}
+
+/* Center the logo */
+.login-logo {
+    width: 100px;
+    margin: 0 auto 1rem auto;
+    display: block;
+}
+
+h2 {
+    color: #333333;
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.login-btn {
+    background-color: #f05b33;
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 1rem;
+    transition: background-color 0.3s;
+}
+
+.login-btn:hover {
+    background-color: #e65b00;
+}
+
+.signup-link,
+.forgot-password {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+}
+
+.signup-link a,
+.forgot-password a {
+    color: #f05b33;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.signup-link a:hover,
+.forgot-password a:hover {
+    text-decoration: underline;
+}
+
+/* Media Query for Small Screens */
+@media (max-width: 600px) {
+    .login-container {
+        margin-top: -6px;
+        justify-content: flex-start; /* Align the container towards the left */
+        margin-left: -60px;
+        padding-left: 1% !important; /* Reduce padding to move the form left */
+    }
+
+    .login-form {
+        width: 100%; /* Use 95% of the screen width */
+        max-width: 500px !important; /* Constrain to a reasonable max width */
+        padding: 1.5rem;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    h2 {
+        font-size: 1.25rem;
+    }
+
+    .login-btn {
+        font-size: 0.9rem;
+        padding: 10px;
+    }
+
+    .signup-link,
+    .forgot-password {
+        font-size: 0.85rem;
+    }
+
+    .login-logo {
+        width: 80px;
+    }
+}
+
+/* Media Query for Extra Small Screens */
+@media (max-width: 400px) {
+    .login-container {
+        width: 90vw; 
+        margin: 0; /* ✅ Removes extra margins */
+        padding: 0; /* ✅ Removes internal padding */
+        margin-left: -150px;
+        display: flex;
+        flex-direction: column;
+        align-items: center; /* Centers content properly */
+    }
+
+    .login-form {
+        width: 90%; /* ✅ Keeps form slightly inside for a better look */
+        max-width: 350px; /* ✅ Prevents excessive stretching */
+        padding: 1rem 2rem; /* ✅ Adjust padding for better spacing */
+    }
+
+    h2 {
+        font-size: 1.1rem;
+        margin-bottom: 1rem;
+    }
+
+    .login-btn {
+        font-size: 0.85rem;
+        width: 100%; /* ✅ Ensures button stretches properly */
+    }
+
+    .signup-link,
+    .forgot-password {
+        font-size: 0.8rem;
+    }
+
+    .login-logo {
+        width: 70px;
+    }
+}
+
+
+/* Styling for input fields */
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 1rem;
+    font-size: 1rem;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    background-color: #f9f9f9;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+/* Focus effect for input fields */
+input[type="email"]:focus,
+input[type="password"]:focus {
+    border-color: #f05b33;
+    box-shadow: 0 0 6px rgba(240, 91, 51, 0.5);
+    outline: none;
+    background-color: #ffffff;
+}
+
+/* Placeholder text styling */
+input::placeholder {
+    color: #aaaaaa;
+    font-style: italic;
+}
+
+/* Media Query for Small Screens */
+@media (max-width: 600px) {
+    input[type="email"],
+    input[type="password"] {
+        font-size: 0.9rem;
+        padding: 10px;
+    }
+}
+
+/* Media Query for Extra Small Screens */
+@media (max-width: 400px) {
+    input[type="email"],
+    input[type="password"] {
+        font-size: 0.85rem;
+        padding: 8px;
+    }
+}
+.back-btn {
+    position: absolute;
+    top: 30px;
+    left: 150px;
+    background: #f05b33; /* Attractive background color */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.2);
+  }
+  
+  .back-btn:hover {
+    background: #d74b2a; /* Darker shade on hover */
+    transform: scale(1.05); /* Slight enlargement */
+  }
+  @media screen and (max-width: 600px) {
+    .back-btn {
+      top: 20px;
+      left: 12px;
+      padding: 8px 12px;
+      font-size: 14px;
+      border-radius: 6px;
+    }
+  }
+  
+  @media screen and (max-width: 400px) {
+    .back-btn {
+      top: 15px;
+      left: 12px;
+      padding: 8px 12px;
+      font-size: 14px;
+    }
+  }

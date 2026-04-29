@@ -1,0 +1,55 @@
+/* src/CharacterPage.css */
+.characters-page {
+  display: flex;
+  background-color: #ffffff;
+}
+
+.characters-content {
+  width: 100%;
+  padding: 20px;
+  color: #333333;
+}
+
+.characters-content h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #f05b33;
+  position: sticky;
+  top: 0;
+  margin-top: -100px; /* Move title further up */
+  margin-bottom: 25px;
+  margin-left: 10px; /* Move title slightly to the right */
+  z-index: 10;
+}
+
+/* Updated grid with spacing and alignment */
+.character-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  margin-left: 10px;
+  justify-items: start; /* Align items slightly to the left */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .characters-content {
+    margin-top: -20px; /* Move page slightly up for small screens */
+    /* margin-left: -110px; */
+  }
+
+  .characters-content h1 {
+    margin-left: -110px;
+    font-size: 2rem;
+    font-weight: bold;
+    /* margin-left: 40px; */
+    margin-top: -80px; /* Adjust for smaller screens */
+  }
+
+  .character-grid {
+    margin-left: -110px;
+    gap: 20px; /* Smaller gap for compact view */
+    /* margin-left: 5px;  */
+    justify-items: center; /* Center-align the grid */
+  }
+}

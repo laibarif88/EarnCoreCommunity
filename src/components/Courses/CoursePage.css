@@ -1,0 +1,100 @@
+/* src/CoursePage.css */
+.course-page {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  width: 100%;
+  padding: 20px;
+  color: #333333;
+  box-sizing: border-box;
+  margin-left: -20px; /* Move the entire container slightly to the left */
+}
+
+.course-page h1 {
+  font-size: 2rem;
+  font-weight: 500;
+  color: #f05b33;
+  margin-top: 12px;
+  margin-bottom: 5px;
+  text-align: left; 
+  margin-left: 12px;
+}
+
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); /* Responsive grid */
+  gap: 10px;
+  width: 100%;
+  justify-items: start; /* Align items to the start (left) */
+  margin: 0 auto;
+  box-sizing: border-box;
+  padding-left: 20px; /* Add padding to the left to align content */
+}
+
+.course-add-button {
+  padding: 12px 20px;
+  background-color: #f05b33; /* Vibrant orange */
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  margin-top: 20px; /* Adjusted margin */
+  align-self: flex-start; /* Align the button to the left */
+  position: relative;
+  margin-left: 20px; /* Move the button slightly to the left */
+}
+
+.course-add-button:hover {
+  background-color: #d94f2d; /* Slightly darker orange */
+  transform: translateY(-2px); /* Subtle hover lift */
+}
+
+.course-add-button:focus {
+  outline: 2px solid #ffccaa; /* Accessible focus outline */
+}
+
+@media (max-width: 1200px) {
+  .course-grid {
+    grid-template-columns: repeat(3, 1fr); 
+  }
+}
+
+@media (max-width: 768px) {
+  .course-grid {
+    grid-template-columns: repeat(2, 1fr); 
+    padding-left: 1px;
+  }
+
+  .course-page h1 {
+    font-size: 1.8rem; 
+    padding-left: 10px; 
+  }
+
+  .course-add-button {
+    font-size: 14px; 
+    padding: 10px 16px;
+    margin-left: 5px; 
+  }
+}
+
+@media (max-width: 480px) {
+  .course-grid {
+    grid-template-columns: 1fr; 
+    padding-left: 1px;
+    margin-left: -40px;
+  }
+
+  .course-page h1 {
+    font-size: 1.5rem; 
+    margin-left: -140px;
+  }
+
+  .course-add-button {
+    font-size: 12px;
+    padding: 8px 12px;
+    margin-left: -130px;
+  }
+}

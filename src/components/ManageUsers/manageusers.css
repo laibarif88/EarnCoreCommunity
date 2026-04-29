@@ -1,0 +1,383 @@
+/* Container */
+.container {
+  width: 100%;
+  margin: 5px auto;
+  margin-top: 20px;
+  padding: 20px;
+  background-color: #f5f5f5;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.title {
+  font-size: 2.2rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #333;
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+/* Table Container */
+.table-container {
+  overflow-x: auto;
+  margin-top: 30px;
+  display: block; /* Show table by default */
+}
+
+/* User Table */
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  table-layout: fixed;
+}
+
+.user-table th, .user-table td {
+  padding: 15px 20px;
+  text-align: left;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.user-table th {
+  background-color: #f4f4f4;
+  color: #e65b00;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.user-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.user-table tr:hover {
+  background-color: #8a8989;
+  color: white !important;
+  cursor: pointer;
+  transform: scale(1.0);
+}
+
+/* Card Layout for Small Screens */
+.card-container {
+  display: none; /* Hide cards by default */
+  margin-top: 20px;
+}
+
+.user-card {
+  background-color: #fff;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  border: 1px solid #e0e0e0;
+}
+
+.user-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.user-info p {
+  margin: 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.user-info p strong {
+  color: #333;
+  font-weight: 600;
+}
+
+.edit-button {
+  background-color: #e65b00;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 15px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.edit-button:hover {
+  background-color: #d94d2e;
+}
+
+/* Loading */
+.loading {
+  font-size: 1.5rem;
+  text-align: center;
+  padding: 20px;
+  color: #e65b00;
+}
+
+/* Pagination */
+.pagination {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.pagination-button {
+  padding: 8px 16px;
+  margin: 0 5px;
+  background-color: #e65b00;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.pagination-button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.page-number {
+  font-size: 1rem;
+  margin: 10px 10px;
+  color: #333;
+}
+
+.page-input {
+  width: 50px;
+  padding: 5px;
+  font-size: 16px;
+  text-align: center;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+  transition: all 0.3s ease-in-out;
+}
+
+.page-input:focus {
+  border-color: #e65b00;
+  box-shadow: 0 0 5px #ef7829;
+}
+
+/* Filter Container */
+.filter-container {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  margin-bottom: 20px;
+  gap: 10px;
+}
+
+.filter-container label {
+  font-size: 1.2rem;
+  color: #333;
+  font-weight: 600;
+  margin-right: 10px;
+}
+
+.filter-container select {
+  padding: 8px 15px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background-color: #fff;
+  color: #333;
+  transition: border-color 0.3s ease;
+  width: 200px;
+}
+
+.filter-container select:focus {
+  border-color: #e65b00;
+  outline: none;
+}
+
+/* Edit Modal Styles */
+.edit-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.edit-modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 500px;
+  overflow-y: auto;
+  max-height: 90vh;
+}
+
+.edit-modal-actions {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-around;
+  gap: 10px;
+}
+
+.save-button, .cancel-button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.save-button {
+  background-color: green;
+  color: white;
+}
+
+.save-button:hover {
+  background-color: darkgreen;
+}
+
+.cancel-button {
+  background-color: red;
+  color: white;
+}
+
+.cancel-button:hover {
+  background-color: darkred;
+}
+
+.user-image {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto 15px;
+}
+
+.edit-modal h3, .edit-modal p {
+  text-align: center;
+  margin: 5px 0;
+}
+
+/* Remove Image Button */
+.remove-image-button {
+  background-color: #ff4d4d;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+.remove-image-button:hover {
+  background-color: #cc0000;
+}
+
+.remove-image-button:active {
+  background-color: #b30000;
+}
+
+/* Form Group Styling */
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 8px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.form-group input:focus {
+  border-color: #e65b00;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .container {
+    padding: 20px;
+    margin-left: -20px;
+    transform: translateX(-50px);
+  }
+
+  .table-container {
+    display: none; /* Hide table on small screens */
+  }
+
+  .card-container {
+    display: block; /* Show cards on small screens */
+    padding: 10px;
+  }
+
+  .user-card {
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  .user-info p {
+    font-size: 13px;
+  }
+
+  .edit-button {
+    padding: 8px 12px;
+    font-size: 13px;
+  }
+
+  .filter-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .filter-container select {
+    width: 100%;
+  }
+
+  .edit-modal-content {
+    width: 95%; /* Slightly wider on small screens */
+    padding: 15px;
+  }
+
+  .edit-modal-actions {
+    flex-direction: column; /* Stack buttons vertically on small screens */
+    gap: 10px;
+  }
+
+  .save-button, .cancel-button {
+    width: 100%; /* Full-width buttons on small screens */
+  }
+}

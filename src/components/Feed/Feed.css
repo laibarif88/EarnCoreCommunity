@@ -1,0 +1,947 @@
+.feed-container {
+  max-width: 900px; 
+  margin: 20px auto;
+  padding: 20px;
+  color: #ffffff;
+}
+
+.feed-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  background-color: white;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+  padding: 10px 20px;
+  border-bottom: 1px solid #ddd;
+  margin-top: -190px; 
+  margin-bottom: 100px;
+  padding-top: 70px;
+}
+
+.feed-header h1 {
+  font-size: 1.8rem;
+  color: #f05b33;
+}
+
+.feed-dropdown {
+  position: relative;
+  margin: 20px 0;
+}
+
+.latest {
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.feed-dropdown-menu {
+  position: absolute;
+  background-color: white;
+  border: 1px solid #ccc;
+  color: #f05b33;
+  padding: 10px;
+  width: 150px;
+  z-index: 10;
+  top: 100%;  /* Position dropdown below the Latest button */
+}
+
+.feed-dropdown-item {
+  padding: 8px 10px;
+  cursor: pointer;
+}
+
+.feed-dropdown-item:hover {
+  background-color: #f0f0f0;
+}
+
+
+.latest {
+  font-size: 1.1rem;
+  color: #f05b33;
+  cursor: pointer;
+}
+
+/* Banner Styling */
+.banner {
+  background: linear-gradient(135deg, #ff6a00, #f05b33); /* Gradient background */
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+  margin: 40px 0; 
+  border-radius: 12px; 
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  animation: bannerAnimation 1s ease-in-out; 
+}
+
+/* Banner Title Styling */
+.banner h2 {
+  font-size: 3.5rem;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 15px; /* Space between title and CTA */
+  letter-spacing: 1px; /* Slightly spaced letters for modern look */
+}
+
+/* CTA Text Styling */
+.banner .cta-text {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #fff;
+  margin: 10px 0;
+  padding: 10px;
+  display: inline-block;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background-color 0.3s ease, transform 0.3s ease; /* Smooth hover transition */
+}
+
+.banner .cta-text:hover {
+  background-color: rgba(255, 255, 255, 0.2); /* Slight background change on hover */
+  transform: translateY(-3px); /* Subtle hover effect */
+}
+
+.post-comments {
+  margin-top: 15px;
+  padding: 15px;
+  background: #fdfdfd; /* Soft white background */
+  border: 1px solid #e0e0e0; /* Subtle border */
+  border-radius: 10px; /* Rounded corners */
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto; /* Center alignment */
+}
+
+.comment-item {
+  display: flex; /* Flex layout for avatar and text alignment */
+  align-items: flex-start;
+  margin-bottom: 7px;
+  border-bottom: 1px solid #eee; /* Divider between comments */
+}
+
+.comment-item:last-child {
+  border-bottom: none; /* Remove bottom border for the last comment */
+}
+
+.comment-avatar {
+  flex-shrink: 0; /* Prevent avatar from resizing */
+  width: 40px;
+  height: 40px;
+  border-radius: 50%; /* Make the avatar circular */
+  margin-right: 10px; /* Space between avatar and text */
+  object-fit: cover; /* Ensure the image fits properly */
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1); /* Add a shadow for depth */
+}
+
+.comment-content {
+  flex-grow: 1; 
+}
+
+.comment-username {
+  font-weight: bold;
+  color: #333; /* Darker text for username */
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+.comment-text {
+  font-size: 14px;
+  color: #555; /* Softer text for comment body */
+  line-height: 1.5; /* Increase line height for readability */
+}
+
+.comment-timestamp {
+  font-size: 12px;
+  color: #a3a3a3; /* Light gray text for timestamps */
+  margin-top: 6px;
+  font-style: italic;
+  margin-bottom: 5px;
+}
+
+
+/* Banner Animation */
+@keyframes bannerAnimation {
+  0% {
+      opacity: 0;
+      transform: translateY(20px);
+  }
+  100% {
+      opacity: 1;
+      transform: translateY(0);
+  }
+}
+
+/* Feed Posts */
+.feed-posts {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.feed-post {
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  padding: 15px;
+  box-shadow: 0 4px 10px rgba(0.1, 0.1, 0.1, 0.1);
+  position: relative;
+}
+
+.post-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 10px;
+  justify-content: flex-start; /* Ensures everything stays left-aligned */
+  margin-bottom: 10px;
+  width: 100%;
+  /* margin-left: -100px; */
+}
+
+.post-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-top: -20px;
+  margin-left: -6px;
+  margin-right: 0;
+}
+
+.post-user {
+  font-weight: bold;
+  color: #f05b33;
+  margin-left: 0;
+}
+
+.post-time {
+  font-size: 0.9rem;
+  color: #888888;
+}
+
+.post-share {
+  margin-left: auto;
+  background: none;
+  border: none;
+  color: #f05b33;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.action-timestamp-container {
+  display: flex; 
+  align-items: center; 
+  gap: 10px; 
+  margin-bottom: 5px;
+  margin-left: 5px;
+}
+.post-status {
+  margin-left: auto;
+  background: none;
+  border: none;
+  color: #f05b33;
+  font-size: 0.8rem;
+  font-weight: bold;
+  margin-top: -25px;
+}
+.comment-status,.like-status {
+  margin-left: auto;
+  background: none;
+  border: none;
+  color: #f05b33;
+  font-size: 0.8rem;
+  font-weight: bold;
+  margin-top: -5px;
+}
+
+/* Post Title & Content */
+.post-title {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #333333;
+}
+
+.post-content {
+  font-size: 1rem;
+  color: #333333;
+  margin-bottom: 10px;
+}
+
+.post-image {
+  width: 100%;
+  border-radius: 8px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+/* Post Actions */
+.post-actions {
+  display: flex;
+  justify-content: space-between; /* Distribute space between left and right */
+  align-items: center; /* Vertically align items */
+  margin-top: 10px;
+  gap: 10px !important;
+  flex-wrap: nowrap;
+  white-space: nowrap;
+  overflow: hidden;
+  min-height: 40px;
+}
+.post-action-separator {
+  height: 1px;
+  background-color: #ccc;  
+  width: 100%; 
+  margin: 10px 0; 
+}
+
+/* Action Button Styling */
+.action-btn {
+  background: none;
+  border: none;
+  color: #f05b33;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  padding: 5px 8px;
+  gap: 4px;
+}
+
+.action-comment-btn {
+  background: none;
+  border: none;
+  color: #f05b33;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Like and Comment Icon Styling */
+.action-icon {
+  font-size: 1.2rem;
+  margin-right: 5px !important;
+}
+.action-btn:first-child {
+  margin-right: 0; 
+}
+
+/* Action Count Styling */
+.action-count {
+  color: #888888; /* Lighter color for the count */
+  font-size: 0.9rem;
+  margin-left: 5px; /* Space between icon and the count */
+}
+
+.comment-count {
+  color: #888888; /* Lighter color for the count */
+  font-size: 0.9rem;
+}
+
+/* Hover effect */
+.action-btn .action-count:hover {
+  text-decoration: underline;
+  color: #e06c2c; /* Darker orange on hover */
+}
+
+.action-comment-btn .action-count:hover {
+  text-decoration: underline;
+  color: #e06c2c; /* Darker orange on hover */
+}
+
+.feed-post .action-btn .action-icon.liked { /* More specific selector */
+  color: red;
+  border-color: red;
+}
+.action-icon {
+  color: grey; /* Default grey heart */
+  cursor: pointer;
+  transition: color 0.2s ease-in-out;
+  font-size: 1.2rem;
+    margin-right: 5px; /* Consistent spacing */
+    border: 2px solid #f05b33;
+    border-radius: 50%;
+    padding: 4px;
+    transition: all 0.3s ease;
+    color: grey; /* Default grey heart */
+    cursor: pointer;
+}
+.action-icon:hover {
+  color: #e06c2c; /* Slight hover effect */
+}
+
+.load-more-icon {
+  font-size: 16px; /* Adjust icon size */
+  margin-right: 6px;
+}
+
+.load-more-btn {
+  margin-top: 10px;
+  padding: 5px 10px;
+  color: #e06c2c;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.load-more-btn:hover {
+  color: #f98c51;
+}
+
+
+@media (max-width: 768px) {
+  .feed-container {
+    padding: 10px;
+    margin-left: -150px;
+  }
+
+  .feed-header {
+    display: none;
+  }
+
+  .feed-header h1 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+  }
+
+  .feed-dropdown {
+    margin-top: 10px;
+    width: 100%; /* Take full width */
+    text-align: center;
+  }
+
+  .latest {
+    font-size: 1rem;
+    margin: 0 auto;
+  }
+
+  .feed-dropdown-menu {
+    width: 90%; /* Make dropdown width responsive */
+  }
+
+  .banner {
+    margin-top: -40px;
+    padding: 12px;
+  }
+
+  .banner h2 {
+    font-size: 1.8rem; 
+    letter-spacing: -0.6px;
+  }
+
+  .banner .cta-text {
+    font-size: 1rem;
+  }
+
+  .post-title {
+    font-size: 1rem;
+  }
+
+  .post-content {
+    font-size: 0.9rem;
+  }
+
+  .post-actions {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-between; /* Distribute items */
+    align-items: center;
+    gap: 2px !important;
+  }
+
+
+  .post-share {
+    font-size: 0.8rem;
+  }
+}
+
+.comment-field {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.comment-input {
+  flex: 1;
+  padding: 8px;
+  color:#333;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  resize: none;
+  overflow: hidden;
+  min-height: 40px;
+  max-height: 100px;
+  font-size: 14px;
+}
+
+.comment-send-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-left: 10px;
+  color: #e06c2c;
+  font-size: 16px;
+}
+
+.comment-send-btn:disabled {
+  color: #ccc;
+  cursor: not-allowed;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.loading-spinner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px 0;
+}
+
+.spinner {
+  border: 4px solid rgba(0, 0, 0, 0.1);
+  border-top: 4px solid #e06c2c; /* Change color as needed */
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+}
+
+/* Notification Dropdown Container */
+.notifications-dropdown {
+  position: fixed;
+  top: 24px;
+  left: 1000px;
+  cursor: pointer;
+  z-index: 1000;
+}
+
+/* Notification Bell Icon */
+.notifications-icon {
+  font-size: 20px;
+  color: #e06c2c;
+  position: relative;
+  transition: color 0.3s ease-in-out;
+}
+
+.notifications-icon:hover {
+  color: #d4551c; /* Darker shade on hover */
+}
+
+/* Badge for Unread Notifications */
+.notification-badge {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background-color: #e06c2c;
+  color: white;
+  font-size: 10px;
+  padding: 2px 5px;
+  border-radius: 50%;
+}
+
+/* Dropdown Menu Styling */
+.notifications-dropdown-menu {
+  position: absolute;
+  top: 40px;
+  right: 0;
+  width: 250px;
+  max-height: 300px; 
+  overflow-y: auto;
+  background-color: white;
+  color: #e06c2c;
+  padding: 10px;
+  border-radius: 5px;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  opacity: 0;
+  transform: translateY(-10px);
+  pointer-events: none;
+  z-index: 100;
+}
+
+/* Show Dropdown on Hover */
+/* .notifications-dropdown:hover .notifications-dropdown-menu {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+} */
+.notifications-dropdown-menu.show {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+/* Notification Item Styling */
+.notification-item {
+  padding: 8px 12px;
+  font-size: 14px;
+  border-bottom: 1px solid #eee;
+  transition: background-color 0.3s ease-in-out;
+  cursor: pointer;
+}
+
+.notification-item:last-child {
+  border-bottom: none;
+}
+
+.notification-item:hover {
+  background-color: #f9f3f1;
+  color: #d4551c;
+  font-weight: 500;
+}
+
+.notification-item.read {
+  opacity: 0.6;
+}
+
+.notification-item.error {
+  color: red;
+}
+/* Modal Overlay */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(5px);
+}
+
+/* Modal Box */
+.modal {
+  background: white;
+  border-radius: 12px;
+  width: 350px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Modal Header */
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  background-color: #e06c2c;
+  color: white;
+  font-weight: bold;
+}
+
+.modal-close-btn {
+  margin-top: 40px;
+  /* padding-right: 90px; */
+  font-size: 30px;
+  color: #e06c2c !important;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: color 0.3s;
+  top: -40px !important;
+  right: 10px !important;
+}
+
+.modal-close-btn:hover {
+  color: #ffd4b1;
+}
+
+/* Modal Body */
+.modal-body {
+  padding: 16px;
+}
+
+/* Modal Overlay - Centers the modal on screen */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px; /* Adds spacing on the left and right */
+}
+
+/* Modal Box - Centered & Adjusted Width */
+.modal {
+  background: white;
+  border-radius: 12px;
+  width: 450px; /* Slightly wider for better layout */
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  position: relative;
+}
+
+/* Title - Centered */
+.modal-title {
+  font-size: 30px;
+  font-weight: 500;
+  font-weight: bold;
+  color: #e06c2c;
+  text-align: center;
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+/* Search Field - Full Width */
+.modal-search {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.search-input {
+  width: 90%;
+  padding: 10px;
+  border: 2px solid #e06c2c;
+  color: black;
+  border-radius: 8px;
+  font-size: 22px;
+  outline: none;
+  text-align: center; /* Centers placeholder text */
+}
+
+.search-input:focus {
+  border-color: #cc5b1b;
+}
+
+/* Modal Body - Centered List */
+.modal-body {
+  width: 100%;
+  max-height: 300px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px;
+}
+
+/* No Users Text */
+.no-users {
+  font-size: 16px;
+  color: #999;
+  text-align: center;
+  padding: 20px;
+}
+
+/* User List - Centered */
+.user-list {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+/* User Item - Horizontally Centered */
+.user-item {
+  display: flex;
+  align-items: center;
+  padding: 12px;
+  cursor: pointer;
+  transition: background-color 0.3s ease-in-out;
+  border-radius: 6px;
+  width: 90%;
+  justify-content: flex-start;
+  text-align: left;
+}
+
+.user-item:hover {
+  background-color: #f3f3f3;
+}
+
+/* User Avatar */
+.user-avatar {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 12px;
+  border: 2px solid #e06c2c;
+}
+
+/* User Name */
+.user-name {
+  font-size: 18px;
+  font-weight: 500;
+  color: #e06c2c;
+}
+
+/* Close Button - Positioned at Top Right */
+.modal-close-btn {
+  position: absolute;
+  top: 30px;
+  right: 45px;
+  font-size: 30px;
+  font-weight: 600;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: white;
+}
+
+.modal-close-btn:hover {
+  color: #cc5b1b;
+}
+
+
+/* Loading Overlay */
+.loading-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255, 255, 255, 0.7);
+  z-index: 1050;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Spinner */
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid #e0e0e0;
+  border-top: 4px solid #e06c2c;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 10px;
+}
+
+/* Loading Text */
+.loading-text {
+  font-size: 14px;
+  color: #555;
+  font-weight: bold;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@media (max-width: 768px) {
+  .comment-field {
+    display: flex;
+    flex-direction: row; /* Align input and button in the same row */
+    align-items: center; /* Align vertically */
+    gap: 5px; /* Reduce spacing */
+    width: 100%; /* Make it full-width for better responsiveness */
+  }
+
+  .comment-input {
+    flex-grow: 1; /* Allow input to take available space */
+    min-height: 35px; /* Ensure proper height */
+  }
+
+  .comment-send-btn {
+    flex-shrink: 0; /* Prevent the button from shrinking */
+    padding: 8px 12px; /* Adjust padding for better spacing */
+    font-size: 14px; /* Adjust size for smaller screens */
+  }
+
+  .notifications-dropdown {
+    top: 16px;
+    right: 16px;
+  }
+
+  .notifications-dropdown-menu {
+    width: 95%;
+    max-width: 320px;
+    left: auto;
+    right: 0;
+  }
+
+  .modal {
+    width: 95%;
+  }
+}
+@media (max-width: 600px) {
+  .post-actions {
+    margin-left: -10px; /* Adjust this value as needed */
+  }
+  .action-btn {
+    gap: 1px;
+  }
+}
+mark {
+  background-color: #ffeb3b;
+  color: #000;
+  padding: 0 2px;
+  border-radius: 2px;
+}
+
+.community-tag {
+  display: inline-block;
+  background: linear-gradient(135deg, #f05b33 0%, #f78e48 100%);
+  color: white;
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 5px auto;
+  box-shadow: 0 4px 12px rgba(240, 91, 51, 0.2);
+  position: relative;
+  overflow: hidden;
+  animation: fadeInUp 0.4s ease-out;
+}
+
+.community-tag::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(
+    to bottom right,
+    rgba(255,255,255,0.3) 0%,
+    rgba(255,255,255,0) 60%
+  );
+  transform: rotate(30deg);
+}
+
+.community-tag-container {
+  text-align: center;
+  margin: 10px 0 20px;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

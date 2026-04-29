@@ -1,0 +1,53 @@
+/* src/CharacterCard.css */
+.character-card {
+  background-color: #ffffff;
+  color: #333333;
+  padding: 1.1rem;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  width: 180px;
+  transition: transform 0.3s;
+}
+
+.character-card:hover {
+  transform: scale(1.05);
+}
+
+.character-card .icon {
+  font-size: 2.5rem;
+  color: #f05b33;
+  margin-bottom: 0.5rem;
+}
+
+.character-card h4 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.character-card p {
+  color: #666666;
+  font-size: 0.9rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .character-card {
+    width: 170px; /* Slightly smaller cards */
+    padding: 0.9rem;
+    border-radius: 15px;
+  }
+
+  .character-card .icon {
+    font-size: 2rem;
+    margin-bottom: 0.4rem;
+  }
+
+  .character-card h4 {
+    font-size: 1rem;
+  }
+
+  .character-card p {
+    font-size: 0.8rem;
+  }
+}

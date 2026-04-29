@@ -1,0 +1,217 @@
+/* src/CommunityPage.css */
+
+.community-page {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  width: 100%;
+  padding: 20px;
+  color: #333333;
+}
+.community-form select {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.community-page h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #f05b33;
+  position: sticky;
+  top: 0;
+  margin-top: 10px; /* Move title up slightly */
+  margin-bottom: 4px;
+  /* margin-left: 7px; */
+  /* z-index: 1; */
+}
+
+.community-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* Default 4 columns */
+  gap: 20px;
+  width: 100%;
+  justify-items: center; /* Center items horizontally */
+  margin: 0 auto;
+}
+
+@media (max-width: 1200px) {
+  .community-grid {
+    grid-template-columns: repeat(3, 1fr); /* 3 columns for medium screens */
+  }
+}
+
+@media (max-width: 900px) {
+  .community-grid {
+    grid-template-columns: repeat(3, 1fr); /* 2 columns for small screens */
+  }
+
+  .community-page h1 {
+    font-size: 1.8rem; /* Reduce title size for smaller screens */
+    margin-left: -90px;
+  }
+}
+
+@media (max-width: 600px) {
+  .community-grid {
+    margin-left: -180px;
+    grid-template-columns: 2fr;
+    gap: 15px; /* Reduced spacing */
+  }
+
+  .community-page h1 {
+    font-size: 1.5rem; /* Adjust title size */
+    margin-left: -170px; /* Slightly less left margin */
+  }
+
+  .add-button {
+    font-size: 14px;
+    padding: 10px 15px;
+    margin-left: -70px !important;
+  }
+}
+.add-button {
+  padding: 12px 20px;
+  background-color: #f05b33; /* Vibrant orange */
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  margin: 15px 0; /* Add spacing around button */
+  margin-bottom: 20px;
+  align-self: flex-start; /* Align to the left of the page */
+}
+
+.add-button:hover {
+  background-color: #d94f2d; /* Slightly darker orange */
+  transform: translateY(-2px); /* Subtle hover lift */
+}
+
+.add-button:focus {
+  outline: 2px solid #ffccaa; /* Accessible focus outline */
+}
+
+.form-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; /* Align form to the top */
+  padding-top: 130px; /* Add space from the top for better visibility */
+  padding-left: 160px;
+  overflow-y: auto; /* Allow scrolling if the form is long */
+}
+
+.community-form {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 400px;
+  width: 100%;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.community-form label {
+  display: block;
+  margin: 10px 0 5px;
+  color: #333;
+  font-weight: bold;
+}
+
+.community-form input,
+.community-form select {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.community-form .form-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.save-button,
+.cancel-button {
+  padding: 10px 15px;
+  background-color: #f05b33;
+  color: white;
+  font-size: 14px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.save-button:hover,
+.cancel-button:hover {
+  background-color: #d94f2d;
+  transform: translateY(-2px);
+}
+
+.save-button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.close-button {
+  background: none;
+  border: none;
+  font-size: 20px;
+  color: #f05b33;
+  cursor: pointer;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+.close-button:hover {
+  color: #d94f2d;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .add-button {
+    font-size: 14px;
+    padding: 10px 15px;
+  }
+
+  .community-form {
+    width: 90%; 
+    max-width: 350px;
+    margin-left: 0;
+    margin-top: 50px;
+  }
+
+  .form-modal {
+    padding-left: 0; /* Center the modal */
+    padding-top: 100px; /* Reduce top padding */
+    justify-content: center; /* Center the form */
+  }
+}
+
+@media (max-width: 480px) {
+  .community-grid {
+    grid-template-columns: repeat(2, 1fr);
+    
+  }
+
+  .button-container {
+    justify-content: center;
+  }
+
+  .add-button {
+    width: 90%;
+    text-align: center;
+  }
+}

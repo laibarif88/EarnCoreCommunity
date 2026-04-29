@@ -1,0 +1,23 @@
+.community-form {
+  margin-bottom: 20px;
+}
+
+.community-form .form-group {
+  margin-bottom: 10px;
+}
+
+.community-form input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+@media only screen and (max-width: 600px) {
+  .community-form input {
+    width: calc(100% - 16px);
+    padding: 6px;
+  }
+  
+}

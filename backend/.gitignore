@@ -1,0 +1,63 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies
+node_modules/
+server/node_modules/
+
+# Build outputs
+dist/
+dist-ssr/
+server/dist/
+server/dist-ssr/
+*.local
+
+# Python
+__pycache__/
+*.pyc
+server/__pycache__/
+server/*.pyc
+.venv/
+server/.venv/
+venv/
+
+# Project specific directories
+server/output/
+server/uploads/
+server/transcripts/
+server/audios/
+server/videos/
+server/metadata/
+server/chunks/
+
+# Sensitive files
+credentials.json
+server/cookies.txt
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+server/*.suo
+server/*.ntvs*
+server/*.njsproj
+server/*.sln
+server/*.sw?
+
+.venv/
+server/.venv/
+venv/
+
+Lessons/

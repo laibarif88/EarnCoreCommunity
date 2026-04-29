@@ -1,0 +1,286 @@
+/* General container styling */
+.hiring-game-details-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  margin-top: 2rem;
+}
+
+.hiring-game-details-header{
+  text-align: center;
+  color: white;
+  text-align: center;
+  margin-bottom: 3rem;
+  padding: 1.5rem;
+  background-color: #f05b33;
+  color: #fff;
+  border-radius: 10px 10px 0 0;
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+}
+
+.hiring-game-details-header h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  color: white;
+}
+
+.hiring-game-details-header h5 {
+  font-size: 1.6rem;
+  font-weight: 350;
+  color: #f8f3f3;
+  margin-top: 0.5rem;
+}
+
+.steps-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.step {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.step:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+.outro {
+  background-color: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.outro:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.step.active-step {
+  background-color: #f05b33;
+  color: white !important;
+  box-shadow: 0 6px 12px rgba(240, 91, 51, 0.4);
+}
+
+.step.active-step h2 {
+  color: white;
+}
+
+.step h2 {
+  font-size: 1.5rem;
+  color: #333;
+}
+
+.step p {
+  font-size: 1rem;
+  color: #060606;
+}
+
+/* Enhanced Dropdown styles */
+.dropdown {
+  margin-top: 10px;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 0.3s ease-in-out;
+  overflow: hidden;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.dropdown-item {
+  padding: 15px 20px;
+  font-size: 1rem;
+  color: #333;
+  background-color: #fff;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border-bottom: 1px solid #eee;
+}
+
+.dropdown-item:last-child {
+  border-bottom: none;
+}
+
+.dropdown-item:hover {
+  background-color: #f05b33;
+  color: #fff;
+  /* transform: scale(1.05); */
+}
+.video-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  opacity: 0;
+  animation: fadeIn 0.3s forwards;
+}
+
+.video-modal-content {
+  background: #fff;
+  width: 90%;
+  max-width: 750px;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  position: relative;
+}
+
+.video-close-modal {
+  position: absolute;
+  top: 9px;
+  right: 8px;
+  background: red;
+  color: white;
+  border: none;
+  font-size: 16px;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+.video-close-modal:hover {
+  background: darkred;
+}
+
+.video-modal-content iframe {
+  width: 700px;
+  height: 400px;
+  border-radius: 10px;
+}
+
+@media (max-width: 480px) {
+  .video-modal-content {
+    width: 90%;
+    padding: 15px;
+  }
+  
+  .video-modal-content iframe {
+    width: 370px;
+    height: 200px;
+  }
+  
+  .video-close-modal {
+    font-size: 14px;
+    padding: 3px 8px;
+  }
+}
+
+/* Fade-in effect */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+
+@media screen and (max-width: 768px) {
+  .hiring-game-details-container{
+    margin-top: 0rem;
+    margin-left: -150px;
+  }
+
+  .hiring-game-details-header{
+    margin-top: -3rem ;
+    margin-bottom: 1.3rem;
+    padding: 0.9rem;
+  }
+
+  .hiring-game-details-header h1 {
+    font-size: 1.4rem; 
+  }
+
+  .hiring-game-details-header h5 {
+    font-size: 1rem !important; 
+  }
+
+  .steps-container {
+    gap: 15px; 
+  }
+
+  .step {
+    padding: 15px;
+    font-size: 0.9rem; 
+  }
+
+  .step h2 {
+    font-size: 1.2rem;
+  }
+
+  .step p {
+    font-size: 0.9rem;
+  }
+
+  /* .video-modal-content {
+    width: 95%;
+    max-width: 400px;
+    padding: 15px; 
+  }
+
+  .video-modal-content iframe {
+    height: 350px;
+  } */
+}
+
+@media screen and (max-width: 480px) {
+  .hiring-game-details-container{
+    margin-left: -150px;
+  }
+  .hiring-game-header h1 {
+    font-size: 1.2rem; 
+  }
+
+  .steps-container {
+    gap: 10px; 
+  }
+
+  .step {
+    padding: 10px; 
+  }
+
+  .step h2 {
+    font-size: 1rem; 
+  }
+
+  .step p {
+    font-size: 0.8rem; 
+  }
+
+  .video-modal-content {
+    width: 95%;
+    padding: 10px; 
+  }
+
+  iframe {
+    height: 250px; 
+  }
+}

@@ -1,0 +1,108 @@
+/* src/KeyboardShortcutsModals/KeyboardShortcutsModal.css */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.6); /* Darker overlay */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+  }
+  
+  .modal-content {
+    background: linear-gradient(145deg, #ffffff, #f2f2f2); /* Soft gradient background */
+    color: #333;
+    padding: 30px;
+    border-radius: 15px;
+    width: 60%;
+    max-height: 80%;
+    overflow-y: auto;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    text-align: left; /* Left-aligned text */
+    font-family: 'Poppins', sans-serif; /* Modern, clean font */
+  }
+  
+  h2 {
+    color: #f05b33; /* Vibrant orange color */
+    font-size: 28px;
+    margin-bottom: 20px;
+    text-transform: uppercase; /* Bold and impactful heading */
+    text-align: center; /* Centered heading */
+  }
+  
+  .shortcut-section {
+    margin-bottom: 20px;
+  }
+  
+  .shortcut-section h3 {
+    font-size: 20px;
+    color: #f05b33;
+    font-weight: 600;
+    margin-bottom: 15px;
+  }
+  
+  .shortcut-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 15px 0;
+    padding: 12px;
+    border-radius: 10px;
+    background-color: #f9f9f9; /* Soft background color for items */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  }
+  
+  .shortcut-item:hover {
+    background-color: #f2f2f2; /* Hover effect */
+    transform: translateY(-2px); /* Subtle hover animation */
+  }
+  
+  .shortcut-name {
+    font-size: 18px;
+    color: #333;
+  }
+  
+  .shortcut-key {
+    font-size: 18px;
+    color: #888;
+    font-weight: bold; /* Make the shortcut key stand out */
+    letter-spacing: 1px;
+  }
+  
+  button.close-modal {
+    background-color: #f05b33;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 25px;
+    transition: background-color 0.3s ease;
+  }
+  
+  button.close-modal:hover {
+    background-color: #e04d2a; /* Darker orange on hover */
+    transform: scale(1.05); /* Slight scaling on hover */
+  }
+  
+  button.close-modal:focus {
+    outline: none;
+  }
+  
+  .modal-content::-webkit-scrollbar {
+    width: 8px;
+  }
+  
+  .modal-content::-webkit-scrollbar-thumb {
+    background-color: #f05b33;
+    border-radius: 10px;
+  }
+  
+  .modal-content::-webkit-scrollbar-track {
+    background: #f0f0f0;
+  }
+  
